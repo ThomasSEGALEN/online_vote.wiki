@@ -1,14 +1,14 @@
 ## Créer ma branche  
   
-Se positionner sur la branche `develop` :  
+Se positionner sur la branche `dev` :  
 ```
-git checkout develop
+git checkout dev
 ```  
 Récupérer les modifications distantes. Il est possible que quelqu'un ait fusionné son travail sur la branche principale.  
 ```
-git pull origin develop
+git pull origin main
 ```  
-Créer la branche de ma tâche depuis la branche `develop` :  
+Créer la branche de ma tâche depuis la branche `dev` :  
 ```
 git checkout -b branch_name
 ```  
@@ -31,7 +31,7 @@ feat/add-authentification-page
   
 ## Pull request  
   
-Pour intégrer votre travail au projet, vous allez maintenant devoir créer une *pull request*. Dans un premier temps, il est nécessaire d'envoyer votre branche sur le serveur distant. Pour se faire, tapez la commande suivante (en pensant à l'adapter) :  
+Pour intégrer votre travail au projet, vous allez maintenant devoir créer une *Pull Request*. Dans un premier temps, il est nécessaire d'envoyer votre branche sur le serveur distant. Pour se faire, tapez la commande suivante (en pensant à l'adapter) :  
 ```
 git push origin branch_name
 ```
