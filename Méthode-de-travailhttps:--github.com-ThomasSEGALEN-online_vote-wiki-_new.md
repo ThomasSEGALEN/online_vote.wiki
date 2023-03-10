@@ -22,6 +22,7 @@ type/description
 Où le type (optionnel) peut être :  
 - **feat** : Pour une tâche qui concerne une fonctionnalité  
 - **fix** : Pour un tâche qui concerne un bug/issue  
+  
 La description, écrite en "[kebab-case](https://fr.wiktionary.org/wiki/kebab_case)", explique l'objectif du commit.  
   
 **Exemple :**  
