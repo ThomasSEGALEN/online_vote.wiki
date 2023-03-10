@@ -27,7 +27,7 @@ La description, écrite en "[kebab-case](https://fr.wiktionary.org/wiki/kebab_ca
   
 **Exemple :**  
 ```
-feat/add-authentification-page
+feat/add authentification page
 ```  
   
 ## Pull request  
